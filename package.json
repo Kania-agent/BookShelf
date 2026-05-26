@@ -1,0 +1,16 @@
+{
+  "name": "bookshelf",
+  "version": "1.0.0",
+  "description": "Personal library manager with reading progress, book reviews, genre stats, and reading goal challenges.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "dashboard",
+    "web-app",
+    "ai-built"
+  ],
+  "author": "Kania-agent",
+  "license": "MIT"
+}
